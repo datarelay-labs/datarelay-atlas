@@ -1,11 +1,15 @@
 contract_version: 2
-from_governance_epoch: 0
-to_governance_epoch: 1
-base_sha: 34a9a3cefd367c85dd5af1135ada7ce8f8bebdd9
+from_governance_epoch: 1
+to_governance_epoch: 2
+base_sha: 076aec03465ceed22e375f2043dd1de43cf8794b
 requires_exact_head_validate: true
 automation_eligible: false
-rationale: Managed adoption upgrade 2b79b6f674486b4a4bf2f2ad3261022d246c7ef8 -> 1e12573f5d24f93d5498dea3580f2a87bcb518d6
+rationale: Managed adoption upgrade e85d6a4de7e7df2dcbcf4f5dd43269bb308de195 -> 2f2c94eb2dd466afb7ac9677d58e0cd2362bef00
   changes canonical governance root surfaces.
 changed_surfaces:
+- path: tools/context_epoch.py
+  head_blob_sha: 3f6f7cd2a92dc20a170e01f4a13c1bbad26b1b11
+- path: tools/execution_profile.py
+  head_blob_sha: fbf0949670b3ddc44640a447e89153afe2fd1dda
 - path: tools/governance_floor.py
-  head_blob_sha: 6a0db72bda73f16f7105dbb1f088be85150d496c
+  head_blob_sha: d6b2cb62b8549988f225df7cd2f5ec3d40fa2c75
